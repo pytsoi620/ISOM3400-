@@ -5,7 +5,7 @@ import numpy as np
 # 1. Page Configuration & Title
 st.set_page_config(page_title="Simple Data App", layout="centered")
 st.title("📊 Interactive Sales Dashboard")
-st.subtitle("Adjust the controls in the sidebar to update the chart and data.")
+st.title("Adjust the controls in the sidebar to update the chart and data.")
 
 # 2. Sidebar Inputs
 st.sidebar.header("Filter Options")
